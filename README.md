@@ -1,4 +1,4 @@
-# Gulf auto sector counts: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (13 December 2026)
+# Gulf auto sector counts: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (14 December 2026)
 
 How big is the automotive trade across the six Gulf states? This repository shows counts for the 13 vehicle-related niches (car dealers, parts and tyres, auto repair, car rental, heavy equipment and similar): **62,208 company records in six countries**, from the [Caravan Leads](https://caravanleads.com) catalogue.
 
