@@ -8,6 +8,10 @@ How big is the automotive trade across the six Gulf states? This repository show
 
 **Contact coverage:** 61,882 records carry a phone number, 9,174 publish an email, 27,965 have WhatsApp or Telegram on record, and 21,463 WhatsApp numbers are marked verified.
 
+## Selling to the Gulf car trade?
+
+[Find buyers](https://caravanleads.com/find-buyers) for [spare parts, tyres and engine oil](https://caravanleads.com/find-buyers#spare-parts) or for [cars](https://caravanleads.com/find-buyers#cars).
+
 ## Files
 
 - `gulf_auto_companies_by_country_niche.csv` has one row per country and vehicle niche (46 rows).
