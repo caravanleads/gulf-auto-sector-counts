@@ -1,12 +1,12 @@
-# Gulf auto sector counts: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (14 December 2026)
+# Gulf auto sector counts: UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain (29 December 2026)
 
-How big is the automotive trade across the six Gulf states? This repository shows counts for the 13 vehicle-related niches (car dealers, parts and tyres, auto repair, car rental, heavy equipment and similar): **62,208 company records in six countries**, from the [Caravan Leads](https://caravanleads.com) catalogue.
+How big is the automotive trade across the six Gulf states? This repository shows counts for the 17 vehicle-related niches (car dealers, parts and tyres, auto repair, car rental, heavy equipment and similar): **65,083 company records in six countries**, from the [Caravan Leads](https://caravanleads.com) catalogue.
 
-**By country:** Saudi Arabia 27,977, UAE 24,969, Oman 3,514, Qatar 3,049, Kuwait 1,369, Bahrain 1,330 (a company that works in several niches is counted once per niche).
+**By country:** Saudi Arabia 26,478, UAE 25,158, Qatar 4,610, Oman 4,429, Bahrain 2,574, Kuwait 1,834 (a company that works in several niches is counted once per niche).
 
-**Largest vehicle niches in the Gulf:** Auto repair & tyres 21,709, Parts & tyres 5,698, Car wash & detailing 5,696, Heavy equipment 4,918, Car dealers 4,876, Car rental 4,502.
+**Largest vehicle niches in the Gulf:** Auto repair & tyres 21,697, Parts & tyres 6,662, Car dealers 5,723, Car wash & detailing 5,296, Car rental 5,029, Auto electrics & audio 4,405.
 
-**Contact coverage:** 61,882 records carry a phone number, 9,174 publish an email, 27,965 have WhatsApp or Telegram on record, and 21,463 WhatsApp numbers are marked verified.
+**Contact coverage:** 65,007 records carry a phone number, 8,950 publish an email, 28,949 have WhatsApp or Telegram on record, and 23,989 WhatsApp numbers are marked verified.
 
 ## Selling to the Gulf car trade?
 
@@ -14,7 +14,7 @@ How big is the automotive trade across the six Gulf states? This repository show
 
 ## Files
 
-- `gulf_auto_companies_by_country_niche.csv` has one row per country and vehicle niche (46 rows).
+- `gulf_auto_companies_by_country_niche.csv` has one row per country and vehicle niche (86 rows).
 
 There are no company names, phone numbers, emails or addresses here, only counts. Licence: [CC BY 4.0](LICENSE). Please cite as in [CITATION.cff](CITATION.cff).
 
